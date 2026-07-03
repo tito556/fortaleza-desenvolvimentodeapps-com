@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fortaleza.desenvolvimentodeapps.com/sitemap.xml
